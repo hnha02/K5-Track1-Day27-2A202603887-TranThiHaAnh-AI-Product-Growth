@@ -14,5 +14,5 @@ Tôi dùng Claude Code (model Claude Opus 5.5) trong VS Code, chạy trực ti�
 | Trạm 4: 5 luật, guardrail | AI soạn | Mỗi vế KHÔNG THÌ chặn một phản xạ sai của B2C: đổ thêm quảng cáo, giảm giá, tăng giá cho tất cả; có 4 luật ⏹. Chưa chạy prompt red-team ở docs/06; tôi cần dán 5 luật vào Chat Phản biện |
 | Tô màu từ Khối 2 | AI, có từ chối | Claude từ chối tô L1 bằng đường giữ chân của đợt kích hoạt (37% · 34% · 20%): đợt đó gồm cả người miễn phí, còn L1 chỉ tính người trả tiền, nên tô ĐỎ là sai định nghĩa. L1 để XÁM, cách đo ghi ở mục "Chưa đo được". Tôi cần quyết cách đọc "đợt" trong Khối 2 |
 | Phát hiện chi phí AI của người miễn phí ≈ 37% doanh thu | AI tính từ Khối 1 + Khối 2 | 9.000 × 2.500 = 22.500.000đ; 610 × 99.000 = 60.390.000đ; tỷ lệ ≈ 37%. Không sửa định nghĩa O1, G2 hay thêm ngưỡng sau khi thấy số; ghi vào "Chưa đo được", đặt ngưỡng ở chu kỳ sau |
-| Ô "Lớp" ở README | AI điền theo đoán | Claude đoán "AI20K K5 · Track 1" từ tên repo; tôi cần kiểm lại với lớp thật |
+| Ô "Lớp" ở README | Tôi | Claude đoán "AI20K K5 · Track 1" từ tên repo; tôi sửa thành lớp thật: "Track 1" |
 | Tác giả commit, push lên GitHub | Tôi yêu cầu, AI làm | Tôi yêu cầu chỉ để tên tôi làm tác giả commit; Claude bỏ dòng đồng tác giả khỏi 3 commit chưa push, rồi push và chạy lại script kiểm |

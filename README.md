@@ -98,7 +98,7 @@ Giờ tính từ lúc bắt đầu buổi. Giảng viên có thể xê dịch t�
 
 - Họ và tên: Trần Thị Hà Anh
 - Mã học viên: 2A202603887
-- Lớp: AI20K K5 · Track 1
+- Lớp: Track 1
 - Bài đã chọn: A · Keeply
 
 | Trạm | Ở đâu |
