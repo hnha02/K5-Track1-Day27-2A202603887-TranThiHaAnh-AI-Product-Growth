@@ -1,6 +1,6 @@
 # Trạm 5 · Operating Dashboard
 
-Cách làm: [docs/07](../docs/07-tram-5-cong-va-dashboard.md). Tô màu bằng số tháng đầu ở [Khối 2](../docs/08-khoi-2-so-thang-dau.md), theo đúng ngưỡng đã commit ở `005ec10` (không sửa ngưỡng sau khi thấy số).
+Cách làm: [docs/07](../docs/07-tram-5-cong-va-dashboard.md). Tô màu bằng số tháng đầu ở [Khối 2](../docs/08-khoi-2-so-thang-dau.md), theo đúng ngưỡng đã commit ở `211be9d` (không sửa ngưỡng sau khi thấy số).
 
 - Sản phẩm: Keeply · app AI ghi biên bản họp cho cá nhân
 - Loại: B2C
