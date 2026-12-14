@@ -114,6 +114,6 @@ Giờ tính từ lúc bắt đầu buổi. Giảng viên có thể xê dịch t�
 
 <!-- Viết ở Trạm 5, sau khi đã tô màu dashboard. Mỗi dòng một câu, có số. -->
 
-- Đèn bật trước: <!-- Điền: id và tên chỉ số, đang bao nhiêu, màu gì (XANH / VÀNG / ĐỎ / XÁM) -->
-- Luật chạy đầu tiên: <!-- Điền: "Luật N", vì số nào trong Khối 2 vượt ngưỡng nào -->
-- Tôi sẽ KHÔNG: <!-- Điền: việc bạn sẽ không làm dù đèn đỏ (vế KHÔNG THÌ của luật đó) -->
+- Đèn bật trước: L1 · giữ chân tuần 4 của người trả tiền mới, đang XÁM vì Khối 2 chưa tách người trả tiền; số gần nhất là W4 của đợt kích hoạt tụt từ 37% xuống 20% ở đợt sau chiến dịch quảng cáo lớn, trong khi mốc đỏ là dưới 91,5%.
+- Luật chạy đầu tiên: Luật 1, ngay khi tách được L1 ngày 21/12/2026: nếu 2 cohort người trả tiền liên tiếp (mỗi cohort ≥ 50 người) dưới 91,5% thì dừng tăng ngân sách quảng cáo; hôm nay chưa luật nào đủ điều kiện vì Khối 2 không có số chi phí, CAC hay huỷ.
+- Tôi sẽ KHÔNG: tăng ngân sách quảng cáo để bù người sẽ huỷ, cũng không gửi mã giảm giá cho người bỏ dùng, dù đợt 3 chỉ còn 20% ở tuần 4 (vế KHÔNG THÌ của Luật 1).
